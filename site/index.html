@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossário de Mandarim</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#c0392b">
+<link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #ffffff; --text: #1f2328; --muted: #656d76;
+    --border: #d8dee4; --head: #eef1f4; --accent: #c0392b; --accent-soft: #fbeaea;
+    --ok: #1a7f37; --col: #9a6700; --formal: #0969da; --flash: #fff3b0;
+  }
+  [data-theme="dark"] {
+    --bg: #0d1117; --card: #161b22; --text: #e6edf3; --muted: #8d96a0;
+    --border: #30363d; --head: #1f252d; --accent: #ff7b72; --accent-soft: #2d1a1a;
+    --ok: #3fb950; --col: #d29922; --formal: #58a6ff; --flash: #4a4012;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    line-height: 1.45; transition: background .2s, color .2s; }
+  .container { max-width: 1300px; margin: 0 auto; padding: 24px 16px 80px; }
+
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+  header h1 { margin: 0; font-size: 1.6rem; }
+  header h1 span { color: var(--accent); }
+  button { font: inherit; cursor: pointer; }
+  .btn { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; }
+  .btn:hover { border-color: var(--accent); }
+
+  .toolbar { position: sticky; top: 0; z-index: 10; background: var(--bg); padding: 10px 0; border-bottom: 1px solid var(--border); margin-bottom: 16px; }
+  .search-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  #searchInput { flex: 1 1 280px; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--card); color: var(--text); font-size: 1rem; }
+  #searchInput:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+  #counter { color: var(--muted); font-size: .9rem; }
+  #ttsStatus { font-size: .85rem; color: var(--muted); padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); }
+  #ttsStatus.warn { color: var(--col); border-color: var(--col); }
+  #ttsStatus.out { color: var(--accent); border-color: var(--accent); }
+  #ttsMsg { font-size: .85rem; min-height: 1.2em; margin-top: 6px; color: var(--muted); }
+  #ttsMsg.err { color: var(--accent); }
+  nav.cat-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  nav.cat-nav button { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; font-size: .85rem; }
+  nav.cat-nav button:hover { background: var(--accent-soft); border-color: var(--accent); }
+
+  .category { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 20px;
+    scroll-margin-top: 150px; transition: background .6s; }
+  .category.flash { background: var(--flash); }
+  .category h2 { margin: 0 0 12px; font-size: 1.2rem; }
+  .category h2 .n { color: var(--muted); font-weight: normal; font-size: .9rem; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+  th { background: var(--head); font-size: .85rem; color: var(--muted); font-weight: 600; }
+  tbody tr:hover { background: var(--accent-soft); }
+  td.zh { font-size: 1.25rem; white-space: nowrap; }
+  td.pinyin { color: var(--accent); white-space: nowrap; }
+  td.structure { font-family: ui-monospace, Menlo, monospace; font-size: .85rem; }
+  td.en { color: var(--muted); font-size: .9rem; }
+  td.reg { white-space: nowrap; font-size: .85rem; }
+  .reg-ok { color: var(--ok); } .reg-col { color: var(--col); } .reg-formal { color: var(--formal); }
+  .nota { display: block; color: var(--muted); font-size: .8rem; margin-top: 2px; }
+  .exemplo { display: block; margin-top: 5px; padding: 4px 8px; border-left: 3px solid var(--accent); background: var(--accent-soft); border-radius: 4px; font-size: .88rem; }
+  .exemplo .ex-zh { font-size: 1.02rem; }
+  .exemplo .ex-py { color: var(--accent); }
+  .exemplo .ex-pt { color: var(--muted); }
+  .speak-btn.mini { font-size: .75rem; padding: 0 4px; margin-right: 4px; }
+  .cat-desc { margin: -4px 0 12px; padding: 10px 12px; background: var(--head); border-radius: 8px; font-size: .9rem; line-height: 1.5; }
+  .cat-desc .fontes { display: block; margin-top: 6px; color: var(--muted); font-size: .8rem; }
+  .cat-desc .fontes a { color: var(--accent); }
+  .origem { display: inline-block; color: var(--muted); font-size: .7rem; margin-top: 3px; padding: 0 6px; border: 1px solid var(--border); border-radius: 999px; }
+  .col-audio { width: 52px; text-align: center; }
+  .speak-btn { background: none; border: 1px solid var(--border); border-radius: 6px; padding: 2px 6px; }
+  .speak-btn:hover:not(:disabled) { border-color: var(--accent); }
+  .speak-btn:disabled { opacity: .35; cursor: not-allowed; }
+  .speak-btn.loading { animation: pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity: .4; } }
+
+  .hidden { display: none !important; }
+  .no-results { text-align: center; color: var(--muted); padding: 40px; }
+  .load-error { background: var(--accent-soft); border: 1px solid var(--accent); color: var(--accent); padding: 16px; border-radius: 8px; }
+
+  #toTop { position: fixed; right: 20px; bottom: 20px; width: 44px; height: 44px; border-radius: 50%;
+    background: var(--accent); color: #fff; border: none; font-size: 1.2rem; box-shadow: 0 2px 8px rgba(0,0,0,.25);
+    opacity: 0; pointer-events: none; transition: opacity .2s; }
+  #toTop.show { opacity: 1; pointer-events: auto; }
+
+  @media (max-width: 800px) {
+    .col-struct, .col-en { display: none; }
+    .toolbar { position: static; }
+    nav.cat-nav { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
+    nav.cat-nav button { white-space: nowrap; }
+    .category { overflow-x: auto; scroll-margin-top: 10px; }
+    td.reg, td.pinyin { white-space: normal; }
+    td.zh { font-size: 1.1rem; }
+    .category { padding: 10px; }
+    th, td { padding: 6px; }
+  }
+  /* Celular (ex.: Galaxy S24, ~412px): deixa o chinês quebrar linha para a tabela caber na tela. */
+  @media (max-width: 500px) {
+    .container { padding: 12px 8px 80px; }
+    td.zh { white-space: normal; max-width: 5.5em; overflow-wrap: anywhere; }
+    td.pinyin { max-width: 7em; }
+    td.reg { font-size: .72rem; max-width: 4.5em; overflow-wrap: anywhere; }
+    th, td { padding: 5px 4px; font-size: .9rem; }
+    .col-audio { width: 40px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📘 Glossário de <span>Mandarim</span></h1>
+    <div>
+      <button id="keyBtn" class="btn" type="button" title="Definir a chave VoiceRSS (salva só neste navegador)">🔑 Chave TTS</button>
+      <button id="themeToggle" class="btn" type="button">🌙 Escuro</button>
+    </div>
+  </header>
+
+  <div class="toolbar">
+    <div class="search-row">
+      <input id="searchInput" type="search" placeholder="Filtrar por chinês, pinyin, português, estrutura, inglês…" autocomplete="off">
+      <span id="counter"></span>
+      <span id="ttsStatus">🔊 <span id="ttsCount">0</span>/350 hoje</span>
+    </div>
+    <div id="ttsMsg"></div>
+    <nav class="cat-nav" id="catNav"></nav>
+  </div>
+
+  <div id="glossary"></div>
+  <div class="no-results hidden" id="noResults">Nenhum resultado encontrado.</div>
+</div>
+
+<button id="toTop" type="button" title="Voltar ao topo">↑</button>
+
+<!-- Fonte única dos termos. Edite apenas este arquivo para incluir vocabulário. -->
+<script src="dados/glossario-dados.js"></script>
+<script>
+  // ===================== CONFIG =====================
+  // A chave VoiceRSS NÃO fica no código publicado: cada navegador guarda a sua em localStorage.
+  const STORAGE_KEY = 'mandarim-voicerss-key';
+  function getKey() { return (localStorage.getItem(STORAGE_KEY) || '').trim(); }
+  const DAILY_LIMIT = 350;
+  const STORAGE_COUNT = 'mandarim-tts-count';
+  const STORAGE_DATE  = 'mandarim-tts-date';
+  const STORAGE_THEME = 'mandarim-theme';
+  const REG_CLASS = { falado: 'reg-ok', coloquial: 'reg-col', formal: 'reg-formal' };
+
+  // ===================== DARK MODE =====================
+  const html = document.documentElement;
+  const toggle = document.getElementById('themeToggle');
+  function applyTheme(theme) {
+    html.setAttribute('data-theme', theme);
+    toggle.textContent = theme === 'dark' ? '☀️ Claro' : '🌙 Escuro';
+    localStorage.setItem(STORAGE_THEME, theme);
+  }
+  const savedTheme = localStorage.getItem(STORAGE_THEME);
+  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  applyTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+  toggle.addEventListener('click', () => applyTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark'));
+
+  // ===================== RENDERIZAÇÃO A PARTIR DOS DADOS =====================
+  const glossary = document.getElementById('glossary');
+  const catNav = document.getElementById('catNav');
+
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;   // textContent: nada dos dados vira HTML
+    return e;
+  }
+
+  function validate(d) {
+    const ids = new Set(), pairs = new Set(), cats = new Set(d.categorias.map(c => c.id));
+    d.termos.forEach(t => {
+      if (ids.has(t.id)) console.warn('[glossário] id repetido:', t.id);
+      ids.add(t.id);
+      const k = t.hanzi + '|' + t.categoria + '|' + t.portugues;
+      if (pairs.has(k)) console.warn('[glossário] termo repetido na mesma categoria:', t.hanzi);
+      pairs.add(k);
+      if (!cats.has(t.categoria)) console.warn('[glossário] categoria desconhecida:', t.categoria, 'em', t.id);
+      if (!REG_CLASS[t.registro]) console.warn('[glossário] registro inválido:', t.registro, 'em', t.id);
+    });
+  }
+
+  function headerRow(showStruct) {
+    const tr = el('tr');
+    tr.append(el('th', 'col-audio', 'Ouvir'), el('th', null, 'Chinês'), el('th', null, 'Pinyin'), el('th', null, 'Português'));
+    if (showStruct) tr.append(el('th', 'col-struct', 'Estrutura'));
+    tr.append(el('th', 'col-en', 'Inglês'), el('th', null, 'Registro'));
+    return tr;
+  }
+
+  function termRow(t, showStruct) {
+    const tr = el('tr');
+    tr.dataset.id = t.id;
+    const tdAudio = el('td', 'col-audio');
+    const btn = el('button', 'speak-btn', '🔊');
+    btn.type = 'button'; btn.title = 'Ouvir'; btn.dataset.say = t.audio || t.hanzi;
+    tdAudio.append(btn);
+    const tdPt = el('td', null, t.portugues);
+    if (t.nota) tdPt.append(el('span', 'nota', t.nota));
+    if (t.exemplo) {
+      // Frase de exemplo com a estrutura (campo opcional: exemplo, exemploPinyin, exemploPt).
+      const ex = el('span', 'exemplo');
+      const exBtn = el('button', 'speak-btn mini', '🔊');
+      exBtn.type = 'button'; exBtn.title = 'Ouvir o exemplo'; exBtn.dataset.say = t.exemplo;
+      ex.append(exBtn, el('span', 'ex-zh', t.exemplo));
+      if (t.exemploPinyin) ex.append(' ', el('span', 'ex-py', '(' + t.exemploPinyin + ')'));
+      if (t.exemploPt) ex.append(' ', el('span', 'ex-pt', '— ' + t.exemploPt));
+      tdPt.append(ex);
+    }
+    if (t.origem) { const o = el('span', 'origem', t.origem); o.title = 'Módulo-Lição do curso Conversational Chinese'; tdPt.append(o); }
+    tr.append(tdAudio, el('td', 'zh', t.hanzi), el('td', 'pinyin', t.pinyin), tdPt);
+    if (showStruct) tr.append(el('td', 'structure col-struct', t.estrutura || ''));
+    tr.append(el('td', 'en col-en', t.ingles), el('td', 'reg ' + (REG_CLASS[t.registro] || ''), t.registroTexto));
+    return tr;
+  }
+
+  function addNav(id, label) {
+    const b = el('button', null, label);
+    b.type = 'button'; b.dataset.target = id;
+    catNav.append(b);
+  }
+
+  function render(d) {
+    validate(d);
+    d.categorias.forEach(cat => {
+      const termos = d.termos.filter(t => t.categoria === cat.id);
+      if (!termos.length) return;
+      const show = cat.mostrarEstrutura !== false;
+      const box = el('section', 'category'); box.id = cat.id;
+      const h2 = el('h2', null, cat.nome + ' ');
+      h2.append(el('span', 'n', '(' + termos.length + ')'));
+      const table = el('table'), thead = el('thead'), tbody = el('tbody');
+      thead.append(headerRow(show));
+      termos.forEach(t => tbody.append(termRow(t, show)));
+      box.append(h2);
+      if (cat.descricao) {
+        // Texto curto sobre o sentido central da seção, com fontes (campos opcionais: descricao, fontes[{titulo, url}]).
+        const p = el('p', 'cat-desc', cat.descricao);
+        const fontes = (cat.fontes || []).filter(f => /^https:\/\//.test(f.url || ''));
+        if (fontes.length) {
+          const sp = el('span', 'fontes', 'Fontes: ');
+          fontes.forEach((f, i) => {
+            const a = el('a', null, f.titulo); a.href = f.url; a.target = '_blank'; a.rel = 'noopener';
+            sp.append(a); if (i < fontes.length - 1) sp.append(' · ');
+          });
+          p.append(sp);
+        }
+        box.append(p);
+      }
+      table.append(thead, tbody); box.append(table);
+      glossary.append(box);
+      addNav(cat.id, cat.nome);
+    });
+
+    if (d.comparacoes && d.comparacoes.length) {
+      const box = el('section', 'category comparisons'); box.id = 'cat-comparisons';
+      box.append(el('h2', null, '🔍 Pares Comparativos'));
+      const table = el('table'), thead = el('thead'), tbody = el('tbody'), hr = el('tr');
+      hr.append(el('th', null, 'Par'), el('th', null, 'Diferença-chave'), el('th', null, 'Exemplo'));
+      thead.append(hr);
+      d.comparacoes.forEach(c => {
+        const tr = el('tr'); tr.dataset.id = c.id;
+        tr.append(el('td', 'zh', c.par), el('td', null, c.diferenca), el('td', null, c.exemplo));
+        tbody.append(tr);
+      });
+      table.append(thead, tbody); box.append(table); glossary.append(box);
+      addNav('cat-comparisons', '🔍 Comparativos');
+    }
+  }
+
+  const DADOS = window.GLOSSARIO_DADOS;
+  if (!DADOS) {
+    glossary.append(el('div', 'load-error',
+      'Não foi possível carregar dados/glossario-dados.js. Verifique se a pasta "dados" está ao lado deste arquivo.'));
+  } else {
+    render(DADOS);
+  }
+
+  // ===================== NAVEGAÇÃO =====================
+  catNav.addEventListener('click', e => {
+    const b = e.target.closest('button[data-target]');
+    if (!b) return;
+    const target = document.getElementById(b.dataset.target);
+    if (!target || target.classList.contains('hidden')) return;
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    target.classList.add('flash');
+    setTimeout(() => target.classList.remove('flash'), 1200);
+  });
+
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 400), { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+  // ===================== FILTRO =====================
+  const input = document.getElementById('searchInput');
+  const counter = document.getElementById('counter');
+  const noResults = document.getElementById('noResults');
+  const rows = document.querySelectorAll('#glossary tbody tr');
+  const categories = document.querySelectorAll('#glossary .category');
+  const termRows = document.querySelectorAll('#glossary .category:not(.comparisons) tbody tr');
+
+  function updateCounter() {
+    const visible = [...termRows].filter(r => !r.classList.contains('hidden')).length;
+    counter.textContent = visible + ' de ' + termRows.length + ' termos';
+  }
+  // Busca sem tons/acentos: "bie" encontra 别 (bié), "zhiyao" encontra zhǐyào, "nu" ou "nv" encontram nǚ.
+  // Também ignora acentos do português ("lição" = "licao").
+  function norm(s) {
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+  function variants(s) {
+    const n = norm(s);                       // ü vira u depois do NFD
+    const v = s.toLowerCase().normalize('NFD').replace(/u\u0308/g, 'v').replace(/[\u0300-\u036f]/g, '');
+    return [n, v, n.replace(/\s+/g, ''), v.replace(/\s+/g, '')];
+  }
+  rows.forEach(row => { row._busca = variants(row.textContent); });
+  function filter() {
+    const raw = norm(input.value.trim());
+    const qs = [raw, raw.replace(/\s+/g, '')];
+    const q = raw;
+    let visible = 0;
+    rows.forEach(row => {
+      const match = q === '' || row._busca.some(t => qs.some(x => t.includes(x)));
+      row.classList.toggle('hidden', !match);
+      if (match) visible++;
+    });
+    categories.forEach(cat => {
+      cat.classList.toggle('hidden', cat.querySelectorAll('tbody tr:not(.hidden)').length === 0);
+    });
+    noResults.classList.toggle('hidden', visible > 0);
+    updateCounter();
+  }
+  input.addEventListener('input', filter);
+  updateCounter();
+
+  // ===================== TTS (VoiceRSS) =====================
+  const ttsCountEl = document.getElementById('ttsCount');
+  const ttsMsgEl = document.getElementById('ttsMsg');
+  const ttsStatus = document.getElementById('ttsStatus');
+  const speakButtons = document.querySelectorAll('.speak-btn');
+
+  function todayStr() {
+    const d = new Date();
+    return d.getUTCFullYear() + '-' + (d.getUTCMonth() + 1) + '-' + d.getUTCDate();
+  }
+  function getCount() {
+    if (localStorage.getItem(STORAGE_DATE) !== todayStr()) {
+      localStorage.setItem(STORAGE_DATE, todayStr());
+      localStorage.setItem(STORAGE_COUNT, '0');
+      return 0;
+    }
+    return parseInt(localStorage.getItem(STORAGE_COUNT) || '0', 10);
+  }
+  function setCount(n) { localStorage.setItem(STORAGE_COUNT, String(n)); }
+  function setMsg(text, isErr) { ttsMsgEl.textContent = text; ttsMsgEl.className = isErr ? 'err' : ''; }
+
+  function refreshTtsUI() {
+    const count = getCount();
+    ttsCountEl.textContent = count;
+    ttsStatus.classList.remove('warn', 'out');
+    if (count >= DAILY_LIMIT) {
+      ttsStatus.classList.add('out');
+      setMsg('Limite diário esgotado — pronúncia desabilitada até amanhã (UTC).', true);
+      speakButtons.forEach(b => b.disabled = true);
+    } else if (count >= DAILY_LIMIT * 0.9) {
+      ttsStatus.classList.add('warn');
+      setMsg('Atenção: perto do limite diário.', false);
+    }
+  }
+
+  function cleanForTTS(text) {
+    return text.replace(/[…+]/g, '').replace(/[^一-龥]/g, '').trim();
+  }
+
+  const keyBtn = document.getElementById('keyBtn');
+  function refreshKeyUI() { keyBtn.textContent = getKey() ? '🔑 Chave TTS ✓' : '🔑 Chave TTS'; }
+  keyBtn.addEventListener('click', () => {
+    const v = window.prompt('Cole sua chave VoiceRSS (fica salva só neste navegador). Deixe vazio para apagar.', getKey());
+    if (v === null) return;
+    if (v.trim()) localStorage.setItem(STORAGE_KEY, v.trim()); else localStorage.removeItem(STORAGE_KEY);
+    refreshKeyUI();
+    setMsg(v.trim() ? 'Chave salva neste navegador.' : 'Chave removida.', false);
+  });
+  refreshKeyUI();
+
+  async function speak(text) {
+    if (!getKey()) { setMsg('Defina sua chave VoiceRSS no botão 🔑 Chave TTS para ouvir a pronúncia.', true); return; }
+    const clean = cleanForTTS(text);
+    if (!clean) { setMsg('Texto inválido para pronúncia.', true); return; }
+    const count = getCount();
+    if (count >= DAILY_LIMIT) { refreshTtsUI(); return; }
+    setMsg('Carregando áudio…', false);
+    try {
+      const url = 'https://api.voicerss.org/?key=' + encodeURIComponent(getKey())
+        + '&hl=zh-cn&c=MP3&f=44khz_16bit_stereo&src=' + encodeURIComponent(clean);
+      const resp = await fetch(url);
+      const contentType = resp.headers.get('Content-Type') || '';
+      if (contentType.includes('text/') || !resp.ok) {
+        const errText = await resp.text();
+        let msg = 'Falha na API: ' + errText.slice(0, 120);
+        if (errText.includes('expired') || errText.includes('limitation')) {
+          msg = 'Limite diário da API esgotado.';
+          setCount(DAILY_LIMIT);
+        }
+        setMsg(msg, true);
+        refreshTtsUI();
+        return;
+      }
+      const blob = await resp.blob();
+      const audioUrl = URL.createObjectURL(blob);
+      const audio = new Audio(audioUrl);
+      audio.onended = () => URL.revokeObjectURL(audioUrl);
+      audio.onerror = () => { URL.revokeObjectURL(audioUrl); setMsg('Erro ao reproduzir áudio.', true); };
+      await audio.play();
+      setCount(count + 1);
+      setMsg('', false);
+      refreshTtsUI();
+    } catch (e) {
+      console.error(e);
+      setMsg('Erro de rede/CORS ao chamar a API.', true);
+    }
+  }
+
+  glossary.addEventListener('click', e => {
+    const btn = e.target.closest('.speak-btn');
+    if (!btn || btn.disabled) return;
+    btn.classList.add('loading');
+    speak(btn.dataset.say).finally(() => btn.classList.remove('loading'));
+  });
+
+  refreshTtsUI();
+</script>
+<script>
+  // Modo aplicativo (PWA): só funciona em http(s), não em file://.
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('sw.js').catch(e => console.warn('Service worker:', e));
+  }
+</script>
+</body>
+</html>
