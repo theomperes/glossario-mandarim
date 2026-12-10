@@ -7,8 +7,8 @@
  * Categorias: id, nome, mostrarEstrutura, descricao (opcional: sentido central da seção), fontes (opcional: [{titulo, url}]).
  * exemplo / exemploPinyin / exemploPt (opcional: frase de exemplo exibida abaixo do português, com botão de áudio). */
 window.GLOSSARIO_DADOS = {
-  "versao": 8,
-  "atualizado": "2026-12-09",
+  "versao": 9,
+  "atualizado": "2026-12-10",
   "categorias": [
     {
       "id": "cat-particles",
@@ -327,7 +327,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M1-L10"
+      "origem": "M1-L10",
+      "exemplo": "这家店的饺子最好吃。",
+      "exemploPinyin": "Zhè jiā diàn de jiǎozi zuì hǎochī.",
+      "exemploPt": "Os jiaozi desta loja são os mais gostosos."
     },
     {
       "id": "zhen",
@@ -338,7 +341,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "really / truly (emphasis)",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "今天真热！",
+      "exemploPinyin": "Jīntiān zhēn rè!",
+      "exemploPt": "Hoje está quente mesmo!"
     },
     {
       "id": "hen",
@@ -349,7 +355,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "very",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "他很高。",
+      "exemploPinyin": "Tā hěn gāo.",
+      "exemploPt": "Ele é alto."
     },
     {
       "id": "tai",
@@ -360,7 +369,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "too / so",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "太贵了！",
+      "exemploPinyin": "Tài guì le!",
+      "exemploPt": "Caro demais!"
     },
     {
       "id": "feichang",
@@ -372,7 +384,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M1-L1"
+      "origem": "M1-L1",
+      "exemplo": "我非常喜欢这个城市。",
+      "exemploPinyin": "Wǒ fēicháng xǐhuan zhège chéngshì.",
+      "exemploPt": "Eu gosto muito desta cidade."
     },
     {
       "id": "ye",
@@ -383,7 +398,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "also / too",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "我也是巴西人。",
+      "exemploPinyin": "Wǒ yě shì Bāxī rén.",
+      "exemploPt": "Eu também sou brasileiro."
     },
     {
       "id": "dou",
@@ -394,7 +412,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "all / both (sums up a plural subject)",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "我们都去。",
+      "exemploPinyin": "Wǒmen dōu qù.",
+      "exemploPt": "Nós todos vamos."
     },
     {
       "id": "cai",
@@ -406,7 +427,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M2-L4"
+      "origem": "M2-L4",
+      "exemplo": "他十点才起床。",
+      "exemploPinyin": "Tā shí diǎn cái qǐchuáng.",
+      "exemploPt": "Ele só levantou às dez."
     },
     {
       "id": "jiu",
@@ -418,7 +442,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M1-L8, M2-L4"
+      "origem": "M1-L8, M2-L4",
+      "exemplo": "我六点就起床了。",
+      "exemploPinyin": "Wǒ liù diǎn jiù qǐchuáng le.",
+      "exemploPt": "Eu já tinha levantado às seis."
     },
     {
       "id": "you",
@@ -429,7 +456,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "again (repetition)",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "你又迟到了！",
+      "exemploPinyin": "Nǐ yòu chídào le!",
+      "exemploPt": "Você se atrasou de novo!"
     },
     {
       "id": "zai",
@@ -441,7 +471,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M4-L2"
+      "origem": "M4-L2",
+      "exemplo": "请再说一遍。",
+      "exemploPinyin": "Qǐng zài shuō yí biàn.",
+      "exemploPt": "Fala de novo, por favor."
     },
     {
       "id": "hai",
@@ -454,7 +487,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "nota": "Não usar em perguntas com 过 (anotação anterior).",
-      "origem": "M2-L5"
+      "origem": "M2-L5",
+      "exemplo": "我还没吃饭。",
+      "exemploPinyin": "Wǒ hái méi chīfàn.",
+      "exemploPt": "Ainda não comi."
     },
     {
       "id": "zhi",
@@ -465,7 +501,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "only / just",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "我只喝水。",
+      "exemploPinyin": "Wǒ zhǐ hē shuǐ.",
+      "exemploPt": "Só bebo água."
     },
     {
       "id": "gang",
@@ -477,7 +516,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M3-L10"
+      "origem": "M3-L10",
+      "exemplo": "他刚走。",
+      "exemploPinyin": "Tā gāng zǒu.",
+      "exemploPt": "Ele acabou de sair."
     },
     {
       "id": "gangcai",
@@ -489,7 +531,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M2-L9"
+      "origem": "M2-L9",
+      "exemplo": "刚才谁给我打电话了？",
+      "exemploPinyin": "Gāngcái shéi gěi wǒ dǎ diànhuà le?",
+      "exemploPt": "Quem me ligou agora há pouco?"
     },
     {
       "id": "yiqi",
@@ -500,7 +545,10 @@ window.GLOSSARIO_DADOS = {
       "ingles": "together",
       "registro": "falado",
       "registroTexto": "✅ falado",
-      "categoria": "cat-structures"
+      "categoria": "cat-structures",
+      "exemplo": "我们一起去吧！",
+      "exemploPinyin": "Wǒmen yìqǐ qù ba!",
+      "exemploPt": "Vamos juntos!"
     },
     {
       "id": "keshi",
@@ -1234,7 +1282,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M1-L1",
       "nota": "各付各的 = cada um paga o seu (rachar a conta).",
-      "audio": "各各的"
+      "audio": "各各的",
+      "exemplo": "我们各付各的吧。",
+      "exemploPinyin": "Wǒmen gè fù gè de ba.",
+      "exemploPt": "Vamos rachar: cada um paga o seu."
     },
     {
       "id": "budan-erqie",
@@ -1297,7 +1348,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L1",
-      "nota": "够了！ também quer dizer \"chega!\" (irritado)."
+      "nota": "够了！ também quer dizer \"chega!\" (irritado).",
+      "exemplo": "钱够吗？",
+      "exemploPinyin": "Qián gòu ma?",
+      "exemploPt": "O dinheiro dá?"
     },
     {
       "id": "fangxin",
@@ -1416,7 +1470,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M1-L1",
       "nota": "另 (lìng) = outro.",
-      "audio": "一个另一个"
+      "audio": "一个另一个",
+      "exemplo": "我有两个哥哥，一个是医生，另一个是老师。",
+      "exemploPinyin": "Wǒ yǒu liǎng ge gēge, yí ge shì yīshēng, lìng yí ge shì lǎoshī.",
+      "exemploPt": "Tenho dois irmãos mais velhos: um é médico, o outro é professor."
     },
     {
       "id": "zongshi",
@@ -1464,7 +1521,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M1-L1",
       "nota": "Tom um pouco forte: conselho, surpresa ou irritação.",
-      "audio": "不行吗"
+      "audio": "不行吗",
+      "exemplo": "我自己去不行吗？",
+      "exemploPinyin": "Wǒ zìjǐ qù bù xíng ma?",
+      "exemploPt": "Não posso ir sozinho?"
     },
     {
       "id": "dou-le",
@@ -1814,7 +1874,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L3",
-      "nota": "第一 primeiro, 第二 segundo, 第三 terceiro."
+      "nota": "第一 primeiro, 第二 segundo, 第三 terceiro.",
+      "exemplo": "这是我第一次来中国。",
+      "exemploPinyin": "Zhè shì wǒ dì-yī cì lái Zhōngguó.",
+      "exemploPt": "É a minha primeira vez na China."
     },
     {
       "id": "lunliu",
@@ -2016,7 +2079,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L3",
-      "audio": "要不要"
+      "audio": "要不要",
+      "exemplo": "你要不要喝点儿什么？",
+      "exemploPinyin": "Nǐ yào bu yào hē diǎnr shénme?",
+      "exemploPt": "Quer beber alguma coisa?"
     },
     {
       "id": "cong-li-chulai",
@@ -2068,7 +2134,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L3",
-      "nota": "Em pergunta, 几 = quantos (para menos de 10)."
+      "nota": "Em pergunta, 几 = quantos (para menos de 10).",
+      "exemplo": "我买了几本书。",
+      "exemploPinyin": "Wǒ mǎile jǐ běn shū.",
+      "exemploPt": "Comprei alguns livros."
     },
     {
       "id": "suiran-danshi-keshi",
@@ -2186,7 +2255,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M1-L4"
+      "origem": "M1-L4",
+      "exemplo": "这个是我在网上买的。",
+      "exemploPinyin": "Zhège shì wǒ zài wǎngshang mǎi de.",
+      "exemploPt": "Isto eu comprei pela internet."
     },
     {
       "id": "chuju",
@@ -2359,7 +2431,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L4",
-      "audio": "什么的"
+      "audio": "什么的",
+      "exemplo": "我买了苹果、香蕉什么的。",
+      "exemploPinyin": "Wǒ mǎile píngguǒ, xiāngjiāo shénme de.",
+      "exemploPt": "Comprei maçã, banana e coisas assim."
     },
     {
       "id": "weile",
@@ -2897,7 +2972,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M1-L6"
+      "origem": "M1-L6",
+      "exemplo": "你喜欢什么样的人？",
+      "exemploPinyin": "Nǐ xǐhuan shénmeyàng de rén?",
+      "exemploPt": "De que tipo de pessoa você gosta?"
     },
     {
       "id": "zhu",
@@ -2969,7 +3047,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M1-L6",
       "nota": "De 1 a 9 apenas; 九十 não serve.",
-      "audio": "一两五六"
+      "audio": "一两五六",
+      "exemplo": "我等了五六分钟。",
+      "exemploPinyin": "Wǒ děngle wǔ liù fēnzhōng.",
+      "exemploPt": "Esperei uns cinco ou seis minutos."
     },
     {
       "id": "bu-xing-le",
@@ -3484,7 +3565,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M1-L8"
+      "origem": "M1-L8",
+      "exemplo": "天气越来越冷了。",
+      "exemploPinyin": "Tiānqì yuè lái yuè lěng le.",
+      "exemploPt": "Está ficando cada vez mais frio."
     },
     {
       "id": "de",
@@ -3796,7 +3880,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M1-L10",
       "nota": "有的时候 = às vezes.",
-      "audio": "有的有的"
+      "audio": "有的有的",
+      "exemplo": "有的人喜欢喝茶，有的人喜欢喝咖啡。",
+      "exemploPinyin": "Yǒude rén xǐhuan hē chá, yǒude rén xǐhuan hē kāfēi.",
+      "exemploPt": "Uns gostam de chá, outros de café."
     },
     {
       "id": "xiangxin",
@@ -4001,7 +4088,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L1",
-      "audio": "怎么能呢"
+      "audio": "怎么能呢",
+      "exemplo": "你怎么能这么说呢？",
+      "exemploPinyin": "Nǐ zěnme néng zhème shuō ne?",
+      "exemploPt": "Como você pode dizer isso?"
     },
     {
       "id": "neng",
@@ -4059,7 +4149,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M2-L1"
+      "origem": "M2-L1",
+      "exemplo": "这个菜好吃极了！",
+      "exemploPinyin": "Zhège cài hǎochī jí le!",
+      "exemploPt": "Este prato é gostoso demais!"
     },
     {
       "id": "yi",
@@ -4179,7 +4272,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L1",
-      "audio": "快来快去"
+      "audio": "快来快去",
+      "exemplo": "快来吃饭！",
+      "exemploPinyin": "Kuài lái chīfàn!",
+      "exemploPt": "Vem comer, rápido!"
     },
     {
       "id": "kan-qilai-ting-qilai-chi-qilai",
@@ -4206,7 +4302,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L1",
       "nota": "酸酸的，辣辣的 = azedinho, apimentadinho.",
-      "audio": "甜甜的的"
+      "audio": "甜甜的的",
+      "exemplo": "这个西瓜甜甜的。",
+      "exemploPinyin": "Zhège xīguā tiántián de.",
+      "exemploPt": "Esta melancia está docinha."
     },
     {
       "id": "de-2",
@@ -4220,7 +4319,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L1",
       "nota": "我喜欢吃甜的 = gosto de comer doces.",
-      "audio": "的"
+      "audio": "的",
+      "exemplo": "我要大的。",
+      "exemploPinyin": "Wǒ yào dà de.",
+      "exemploPt": "Quero o grande."
     },
     {
       "id": "xinqing",
@@ -4487,7 +4589,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L2, M2-L10",
       "nota": "三天没上厕所了 = faz três dias que não vai ao banheiro.",
-      "audio": "没了"
+      "audio": "没了",
+      "exemplo": "我三年没回家了。",
+      "exemploPinyin": "Wǒ sān nián méi huíjiā le.",
+      "exemploPt": "Faz três anos que não volto para casa."
     },
     {
       "id": "shishi-kan",
@@ -4500,7 +4605,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L2",
-      "nota": "尝尝看, 听听看."
+      "nota": "尝尝看, 听听看.",
+      "exemplo": "你试试看！",
+      "exemploPinyin": "Nǐ shìshi kàn!",
+      "exemploPt": "Experimenta!"
     },
     {
       "id": "bu-jian-le",
@@ -5035,7 +5143,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L5",
-      "audio": "怎么又了"
+      "audio": "怎么又了",
+      "exemplo": "你怎么又忘了？",
+      "exemploPinyin": "Nǐ zěnme yòu wàng le?",
+      "exemploPt": "Como assim, esqueceu de novo?"
     },
     {
       "id": "bi-hai",
@@ -5048,7 +5159,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L5",
-      "audio": "比还"
+      "audio": "比还",
+      "exemplo": "她比我还高。",
+      "exemploPinyin": "Tā bǐ wǒ hái gāo.",
+      "exemploPt": "Ela é ainda mais alta que eu."
     },
     {
       "id": "hai-you-jiu-yao-le",
@@ -5062,7 +5176,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L5",
       "nota": "还有五分钟电影就要开始了.",
-      "audio": "还有就要了"
+      "audio": "还有就要了",
+      "exemplo": "还有五分钟就要开始了。",
+      "exemploPinyin": "Hái yǒu wǔ fēnzhōng jiù yào kāishǐ le.",
+      "exemploPt": "Faltam cinco minutos para começar."
     },
     {
       "id": "dao-qu-lai",
@@ -5075,7 +5192,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L5",
-      "audio": "到去来"
+      "audio": "到去来",
+      "exemplo": "我们到外面去吃饭吧。",
+      "exemploPinyin": "Wǒmen dào wàimiàn qù chīfàn ba.",
+      "exemploPt": "Vamos comer fora."
     },
     {
       "id": "canjia",
@@ -5180,7 +5300,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M2-L6"
+      "origem": "M2-L6",
+      "exemplo": "这里有各种各样的小吃。",
+      "exemploPinyin": "Zhèlǐ yǒu gè zhǒng gè yàng de xiǎochī.",
+      "exemploPt": "Aqui tem todo tipo de petisco."
     },
     {
       "id": "xiaochi",
@@ -5283,7 +5406,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L6",
-      "audio": "还是很的"
+      "audio": "还是很的",
+      "exemplo": "这个地方还是很漂亮的。",
+      "exemploPinyin": "Zhège dìfang háishi hěn piàoliang de.",
+      "exemploPt": "Este lugar até que é bem bonito."
     },
     {
       "id": "le-duracao",
@@ -5297,7 +5423,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L6",
       "nota": "我们跑了一个小时 = corremos por uma hora.",
-      "audio": "了"
+      "audio": "了",
+      "exemplo": "我学了两年中文。",
+      "exemploPinyin": "Wǒ xuéle liǎng nián Zhōngwén.",
+      "exemploPt": "Estudei chinês por dois anos."
     },
     {
       "id": "ye-mei-guanxi",
@@ -5310,7 +5439,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L6",
-      "audio": "也没关系"
+      "audio": "也没关系",
+      "exemplo": "你不来也没关系。",
+      "exemploPinyin": "Nǐ bù lái yě méi guānxi.",
+      "exemploPt": "Se você não vier, não tem problema."
     },
     {
       "id": "duo-le",
@@ -5336,7 +5468,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L6",
-      "audio": "越越"
+      "audio": "越越",
+      "exemplo": "这首歌我越听越喜欢。",
+      "exemploPinyin": "Zhè shǒu gē wǒ yuè tīng yuè xǐhuan.",
+      "exemploPt": "Quanto mais ouço esta música, mais gosto."
     },
     {
       "id": "yang",
@@ -5536,7 +5671,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L7",
       "nota": "你不能不吃饭 = você tem que comer.",
-      "audio": "不不"
+      "audio": "不不",
+      "exemplo": "我不能不去。",
+      "exemploPinyin": "Wǒ bù néng bú qù.",
+      "exemploPt": "Não posso deixar de ir."
     },
     {
       "id": "gen-bi-qilai",
@@ -5549,7 +5687,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L7",
-      "audio": "跟比起来"
+      "audio": "跟比起来",
+      "exemplo": "跟北京比起来，上海更热。",
+      "exemploPinyin": "Gēn Běijīng bǐ qǐlái, Shànghǎi gèng rè.",
+      "exemploPt": "Comparado com Pequim, Xangai é mais quente."
     },
     {
       "id": "baobei",
@@ -5709,7 +5850,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L8",
-      "audio": "给一种的感觉"
+      "audio": "给一种的感觉",
+      "exemplo": "这个地方给我一种很舒服的感觉。",
+      "exemploPinyin": "Zhège dìfang gěi wǒ yì zhǒng hěn shūfu de gǎnjué.",
+      "exemploPt": "Este lugar me passa uma sensação muito agradável."
     },
     {
       "id": "nushi",
@@ -5793,7 +5937,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L8",
       "nota": "老张, 小王.",
-      "audio": "老小"
+      "audio": "老小",
+      "exemplo": "老王，小李来了。",
+      "exemploPinyin": "Lǎo Wáng, Xiǎo Lǐ lái le.",
+      "exemploPt": "Wang, o Li chegou."
     },
     {
       "id": "jie",
@@ -6232,7 +6379,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M2-L10",
       "nota": "我学中文学了三个月了.",
-      "audio": "了了"
+      "audio": "了了",
+      "exemplo": "我在这儿住了三年了。",
+      "exemploPinyin": "Wǒ zài zhèr zhùle sān nián le.",
+      "exemploPt": "Faz três anos que moro aqui (e continuo)."
     },
     {
       "id": "mojing",
@@ -8661,7 +8811,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L1",
-      "nota": "他不到十八岁."
+      "nota": "他不到十八岁.",
+      "exemplo": "他不到三十岁。",
+      "exemploPinyin": "Tā bú dào sānshí suì.",
+      "exemploPt": "Ele tem menos de trinta anos."
     },
     {
       "id": "nianqing",
@@ -8697,7 +8850,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L1",
-      "audio": "像一样"
+      "audio": "像一样",
+      "exemplo": "他像他爸爸一样高。",
+      "exemploPinyin": "Tā xiàng tā bàba yíyàng gāo.",
+      "exemploPt": "Ele é alto como o pai."
     },
     {
       "id": "xingwei",
@@ -8780,7 +8936,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L1",
-      "audio": "一点儿也不"
+      "audio": "一点儿也不",
+      "exemplo": "这个菜一点儿也不辣。",
+      "exemploPinyin": "Zhège cài yìdiǎnr yě bú là.",
+      "exemploPt": "Este prato não é nem um pouco apimentado."
     },
     {
       "id": "xian",
@@ -8806,7 +8965,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L1",
-      "nota": "我就要喝奶茶！"
+      "nota": "我就要喝奶茶！",
+      "exemplo": "我就要去！",
+      "exemploPinyin": "Wǒ jiù yào qù!",
+      "exemploPt": "Eu vou e pronto!"
     },
     {
       "id": "chugui",
@@ -8831,7 +8993,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L2",
-      "audio": "难道吗"
+      "audio": "难道吗",
+      "exemplo": "难道你不知道吗？",
+      "exemploPinyin": "Nándào nǐ bù zhīdào ma?",
+      "exemploPt": "Não me diga que você não sabe?"
     },
     {
       "id": "xiang-ai",
@@ -8974,7 +9139,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L2",
-      "audio": "重要的是"
+      "audio": "重要的是",
+      "exemplo": "钱不重要，重要的是开心。",
+      "exemploPinyin": "Qián bú zhòngyào, zhòngyào de shì kāixīn.",
+      "exemploPt": "Dinheiro não importa; o importante é estar feliz."
     },
     {
       "id": "touxiang",
@@ -9093,7 +9261,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M4-L3"
+      "origem": "M4-L3",
+      "exemplo": "关于这件事，我们明天再说吧。",
+      "exemploPinyin": "Guānyú zhè jiàn shì, wǒmen míngtiān zài shuō ba.",
+      "exemploPt": "Sobre esse assunto, a gente conversa amanhã."
     },
     {
       "id": "wenzhang",
@@ -9194,7 +9365,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L3",
       "nota": "不查不知道，一查吓一跳.",
-      "audio": "不不知道一吓一跳"
+      "audio": "不不知道一吓一跳",
+      "exemplo": "不看不知道，一看吓一跳。",
+      "exemploPinyin": "Bú kàn bù zhīdào, yí kàn xià yí tiào.",
+      "exemploPt": "Sem olhar você não sabe; quando olha, leva um susto."
     },
     {
       "id": "guoqi",
@@ -9287,7 +9461,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M4-L3"
+      "origem": "M4-L3",
+      "exemplo": "便宜一些吧。",
+      "exemploPinyin": "Piányi yìxiē ba.",
+      "exemploPt": "Faz um pouco mais barato."
     },
     {
       "id": "haojiu",
@@ -9437,7 +9614,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L4",
-      "nota": "百分之四十五 = 45%."
+      "nota": "百分之四十五 = 45%.",
+      "exemplo": "只有百分之十。",
+      "exemploPinyin": "Zhǐ yǒu bǎi fēn zhī shí.",
+      "exemploPt": "Só dez por cento."
     },
     {
       "id": "dian",
@@ -9451,7 +9631,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L4",
       "nota": "四点五 = 4,5.",
-      "audio": "点"
+      "audio": "点",
+      "exemplo": "我发烧了，三十八点五度。",
+      "exemploPinyin": "Wǒ fāshāo le, sānshíbā diǎn wǔ dù.",
+      "exemploPt": "Estou com febre, 38,5 graus."
     },
     {
       "id": "manyi",
@@ -10033,7 +10216,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M4-L6"
+      "origem": "M4-L6",
+      "exemplo": "按照地图走。",
+      "exemploPinyin": "Ànzhào dìtú zǒu.",
+      "exemploPt": "Vai seguindo o mapa."
     },
     {
       "id": "haishi-ba",
@@ -10047,7 +10233,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L6",
       "nota": "你还是别去了.",
-      "audio": "还是吧"
+      "audio": "还是吧",
+      "exemplo": "我们还是打车吧。",
+      "exemploPinyin": "Wǒmen háishi dǎchē ba.",
+      "exemploPt": "É melhor a gente pegar um táxi."
     },
     {
       "id": "cai-bu-ne",
@@ -10061,7 +10250,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L6",
       "nota": "我才不会办卡！",
-      "audio": "才不呢"
+      "audio": "才不呢",
+      "exemplo": "我才不去呢！",
+      "exemploPinyin": "Wǒ cái bú qù ne!",
+      "exemploPt": "Eu é que não vou!"
     },
     {
       "id": "yao",
@@ -10292,7 +10484,10 @@ window.GLOSSARIO_DADOS = {
       "registro": "falado",
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
-      "origem": "M4-L7"
+      "origem": "M4-L7",
+      "exemplo": "我不得不走了。",
+      "exemploPinyin": "Wǒ bùdébù zǒu le.",
+      "exemploPt": "Não tenho escolha, preciso ir."
     },
     {
       "id": "zhan-qilai",
@@ -10723,7 +10918,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L8",
       "nota": "我来打扫房间！",
-      "audio": "来"
+      "audio": "来",
+      "exemplo": "我来开车。",
+      "exemploPinyin": "Wǒ lái kāichē.",
+      "exemploPt": "Deixa que eu dirijo."
     },
     {
       "id": "dui-lai-shuo",
@@ -10736,7 +10934,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L8",
-      "audio": "对来说"
+      "audio": "对来说",
+      "exemplo": "对我来说，中文很难。",
+      "exemploPinyin": "Duì wǒ lái shuō, Zhōngwén hěn nán.",
+      "exemploPt": "Para mim, chinês é difícil."
     },
     {
       "id": "de-rang-ren",
@@ -10750,7 +10951,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L8",
       "nota": "便宜得让人不敢相信.",
-      "audio": "得让人"
+      "audio": "得让人",
+      "exemplo": "今天热得让人受不了。",
+      "exemploPinyin": "Jīntiān rè de ràng rén shòu bu liǎo.",
+      "exemploPt": "Hoje está tão quente que não dá para aguentar."
     },
     {
       "id": "banli",
@@ -11392,7 +11596,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L5, M1-L9",
-      "nota": "喝酒对健康不好 = beber faz mal à saúde."
+      "nota": "喝酒对健康不好 = beber faz mal à saúde.",
+      "exemplo": "抽烟对身体不好。",
+      "exemploPinyin": "Chōuyān duì shēntǐ bù hǎo.",
+      "exemploPt": "Fumar faz mal à saúde."
     },
     {
       "id": "chang-2",
@@ -11493,7 +11700,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L1",
-      "nota": "好吃 (gostoso), 好喝 (bom de beber), 好看 (bonito), 好听 (agradável de ouvir)."
+      "nota": "好吃 (gostoso), 好喝 (bom de beber), 好看 (bonito), 好听 (agradável de ouvir).",
+      "exemplo": "这首歌很好听。",
+      "exemploPinyin": "Zhè shǒu gē hěn hǎotīng.",
+      "exemploPt": "Esta música é muito bonita (boa de ouvir)."
     },
     {
       "id": "hua-5",
@@ -11577,7 +11787,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L6",
-      "nota": "难吃 (ruim), 难看 (feio), 难听 (desagradável de ouvir)."
+      "nota": "难吃 (ruim), 难看 (feio), 难听 (desagradável de ouvir).",
+      "exemplo": "这个药很难吃。",
+      "exemploPinyin": "Zhège yào hěn nánchī.",
+      "exemploPt": "Este remédio é ruim de tomar."
     },
     {
       "id": "rongyi-2",
@@ -11590,7 +11803,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L4",
-      "nota": "心情不好的时候容易喝醉."
+      "nota": "心情不好的时候容易喝醉.",
+      "exemplo": "冬天容易感冒。",
+      "exemploPinyin": "Dōngtiān róngyì gǎnmào.",
+      "exemploPt": "No inverno a gente pega resfriado fácil."
     },
     {
       "id": "lihai-2",
@@ -11854,7 +12070,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M4-L4",
-      "nota": "来一杯这个 = me vê um desse."
+      "nota": "来一杯这个 = me vê um desse.",
+      "exemplo": "来两瓶啤酒！",
+      "exemploPinyin": "Lái liǎng píng píjiǔ!",
+      "exemploPt": "Traz duas cervejas!"
     },
     {
       "id": "duo-2",
@@ -11879,7 +12098,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L9",
-      "nota": "多大？多长时间？多少钱？"
+      "nota": "多大？多长时间？多少钱？",
+      "exemplo": "你多高？",
+      "exemploPinyin": "Nǐ duō gāo?",
+      "exemploPt": "Qual é a sua altura?"
     },
     {
       "id": "guan-4",
@@ -12110,7 +12332,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M1-L2, M2-L3",
       "nota": "小心一点儿！",
-      "audio": "一点儿"
+      "audio": "一点儿",
+      "exemplo": "你说慢一点儿。",
+      "exemploPinyin": "Nǐ shuō màn yìdiǎnr.",
+      "exemploPt": "Fala um pouco mais devagar."
     },
     {
       "id": "yixia",
@@ -12123,7 +12348,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M1-L7, M2-L2",
-      "nota": "稍等一下, 放松一下."
+      "nota": "稍等一下, 放松一下.",
+      "exemplo": "等一下！",
+      "exemploPinyin": "Děng yíxià!",
+      "exemploPt": "Espera um pouquinho!"
     },
     {
       "id": "shang-3",
@@ -14518,7 +14746,10 @@ window.GLOSSARIO_DADOS = {
       "registroTexto": "✅ falado",
       "categoria": "cat-structures",
       "origem": "M2-L6, M2-L10",
-      "nota": "五加六等于十一."
+      "nota": "五加六等于十一.",
+      "exemplo": "二加三等于五。",
+      "exemploPinyin": "Èr jiā sān děngyú wǔ.",
+      "exemploPt": "Dois mais três é igual a cinco."
     },
     {
       "id": "ting-de",
@@ -14532,7 +14763,10 @@ window.GLOSSARIO_DADOS = {
       "categoria": "cat-structures",
       "origem": "M4-L6, M4-L9",
       "nota": "挺有钱啊 = bem rico, hein.",
-      "audio": "挺的"
+      "audio": "挺的",
+      "exemplo": "这家店挺好的。",
+      "exemploPinyin": "Zhè jiā diàn tǐng hǎo de.",
+      "exemploPt": "Esta loja é bem boa."
     },
     {
       "id": "you-qian",
@@ -17197,189 +17431,183 @@ window.GLOSSARIO_DADOS = {
   "comparacoes": [
     {
       "id": "cmp-1",
-      "par": "正在 vs 在",
-      "diferenca": "正在 = mais enfático; 在 = mais curto e coloquial",
-      "exemplo": "我正在吃饭 ≈ 我在吃饭"
+      "par": "正在 (zhèngzài) vs 在 (zài)",
+      "diferenca": "正在 (zhèngzài) = mais enfático; 在 (zài) = mais curto e coloquial",
+      "exemplo": "我正在吃饭 (Wǒ zhèngzài chīfàn — estou comendo agora) ≈ 我在吃饭 (Wǒ zài chīfàn — estou comendo)"
     },
     {
       "id": "cmp-2",
-      "par": "已经 vs 过",
-      "diferenca": "已经 = conclusão/estado atual; 过 = experiência de vida",
-      "exemplo": "我已经吃了 vs 我吃过"
+      "par": "已经 (yǐjīng) vs 过 (guo)",
+      "diferenca": "已经 (yǐjīng) = conclusão/estado atual; 过 (guo) = experiência de vida",
+      "exemplo": "我已经吃了 (Wǒ yǐjīng chī le — já comi) vs 我吃过 (Wǒ chīguo — já provei alguma vez)"
     },
     {
       "id": "cmp-3",
-      "par": "那时候 vs 这个时候",
-      "diferenca": "那时候 = passado; 这个时候 = presente",
-      "exemplo": "那时候我在睡觉 vs 这个时候我在工作"
+      "par": "那时候 (nà shíhou) vs 这个时候 (zhège shíhou)",
+      "diferenca": "那时候 (nà shíhou) = passado; 这个时候 (zhège shíhou) = presente",
+      "exemplo": "那时候我在睡觉 (Nà shíhou wǒ zài shuìjiào — naquela hora eu estava dormindo) vs 这个时候我在工作 (Zhège shíhou wǒ zài gōngzuò — a esta hora estou trabalhando)"
     },
     {
       "id": "cmp-4",
-      "par": "但是 vs 可是 vs 不过",
-      "diferenca": "但是 = neutro; 可是 = coloquial; 不过 = suave",
-      "exemplo": "但是/可是/不过，我不想去"
+      "par": "但是 (dànshì) vs 可是 (kěshì) vs 不过 (búguò)",
+      "diferenca": "但是 (dànshì) = neutro; 可是 (kěshì) = coloquial; 不过 (búguò) = suave",
+      "exemplo": "但是/可是/不过，我不想去 (Dànshì / Kěshì / Búguò, wǒ bù xiǎng qù — mas eu não quero ir)"
     },
     {
       "id": "cmp-5",
-      "par": "应该 vs 必须 vs 得",
-      "diferenca": "应该 = conselho; 必须 = obrigação forte; 得 = necessidade prática",
-      "exemplo": "你应该去 vs 你必须去 vs 你得去"
+      "par": "应该 (yīnggāi) vs 必须 (bìxū) vs 得 (děi)",
+      "diferenca": "应该 (yīnggāi) = conselho; 必须 (bìxū) = obrigação forte; 得 (děi) = necessidade prática",
+      "exemplo": "你应该去 (Nǐ yīnggāi qù — você deveria ir) vs 你必须去 (Nǐ bìxū qù — você tem que ir) vs 你得去 (Nǐ děi qù — você precisa ir)"
     },
     {
       "id": "cmp-6",
-      "par": "别 vs 不应该",
-      "diferenca": "别 = ordem direta; 不应该 = conselho",
-      "exemplo": "别去 vs 你不应该去"
+      "par": "别 (bié) vs 不应该 (bù yīnggāi)",
+      "diferenca": "别 (bié) = ordem direta; 不应该 (bù yīnggāi) = conselho",
+      "exemplo": "别去 (Bié qù — não vá) vs 你不应该去 (Nǐ bù yīnggāi qù — você não deveria ir)"
     },
     {
       "id": "cmp-7",
-      "par": "所有 vs 所有的",
-      "diferenca": "所有 = mais formal/escrito; 所有的 = mais comum na fala",
-      "exemplo": "所有人 vs 所有的人"
+      "par": "所有 (suǒyǒu) vs 所有的 (suǒyǒu de)",
+      "diferenca": "所有 (suǒyǒu) = mais formal/escrito; 所有的 (suǒyǒu de) = mais comum na fala",
+      "exemplo": "所有人 (suǒyǒu rén — todas as pessoas) vs 所有的人 (suǒyǒu de rén — todas as pessoas)"
     },
     {
       "id": "cmp-8",
-      "par": "才 vs 就 (tempo)",
-      "diferenca": "才 = mais tarde que o esperado (sem 了); 就 = mais cedo que o esperado (com 了)",
-      "exemplo": "他八点才到 vs 他七点就到了"
+      "par": "才 (cái) vs 就 (jiù) (tempo)",
+      "diferenca": "才 (cái) = mais tarde que o esperado, sem 了 (le); 就 (jiù) = mais cedo que o esperado, com 了 (le)",
+      "exemplo": "他八点才到 (Tā bā diǎn cái dào — ele só chegou às oito) vs 他七点就到了 (Tā qī diǎn jiù dào le — ele já tinha chegado às sete)"
     },
     {
       "id": "cmp-9",
-      "par": "担心 vs 放心",
-      "diferenca": "担心 + Objeto (preocupar-se com); 放心 sozinho ou 对…放心 (ficar tranquilo)",
-      "exemplo": "我担心你 vs 我对你很放心"
+      "par": "担心 (dānxīn) vs 放心 (fàngxīn)",
+      "diferenca": "担心 (dānxīn) + Objeto (preocupar-se com); 放心 (fàngxīn) sozinho ou 对…放心 (duì… fàngxīn) (ficar tranquilo)",
+      "exemplo": "我担心你 (Wǒ dānxīn nǐ — estou preocupado com você) vs 我对你很放心 (Wǒ duì nǐ hěn fàngxīn — fico tranquilo com você)"
     },
     {
       "id": "cmp-10",
-      "par": "除了…还/也 vs 除了…都",
-      "diferenca": "还/也 = além de (soma); 都 = exceto (exclui)",
-      "exemplo": "除了包子，他还吃了面条 vs 除了这个菜，别的菜都不辣"
-    },
-    {
-      "id": "cmp-11",
-      "par": "把 vs 被",
-      "diferenca": "把 = quem age é o sujeito (foco no que acontece ao objeto); 被 = o sujeito sofre a ação (geralmente algo ruim)",
-      "exemplo": "小美把零食吃完了 vs 零食被小美吃完了"
+      "par": "除了…还/也 (chúle… hái/yě) vs 除了…都 (chúle… dōu)",
+      "diferenca": "还/也 (hái/yě) = além de (soma); 都 (dōu) = exceto (exclui)",
+      "exemplo": "除了包子，他还吃了面条 (Chúle bāozi, tā hái chīle miàntiáo — além do baozi, ele também comeu macarrão) vs 除了这个菜，别的菜都不辣 (Chúle zhège cài, biéde cài dōu bú là — tirando este prato, os outros não são apimentados)"
     },
     {
       "id": "cmp-12",
-      "par": "接受 vs 收到",
-      "diferenca": "接受 = aceitar (decisão); 收到 = receber (chegou até você)",
-      "exemplo": "他收到了通知 vs 他接受了这个机会"
+      "par": "接受 (jiēshòu) vs 收到 (shōudào)",
+      "diferenca": "接受 (jiēshòu) = aceitar (decisão); 收到 (shōudào) = receber (chegou até você)",
+      "exemplo": "他收到了通知 (Tā shōudàole tōngzhī — ele recebeu o aviso) vs 他接受了这个机会 (Tā jiēshòule zhège jīhuì — ele aceitou essa oportunidade)"
     },
     {
       "id": "cmp-13",
-      "par": "刚 vs 刚才",
-      "diferenca": "刚 = advérbio (antes do verbo); 刚才 = substantivo de tempo (pode iniciar a frase)",
-      "exemplo": "我刚到 vs 刚才我在睡觉"
+      "par": "刚 (gāng) vs 刚才 (gāngcái)",
+      "diferenca": "刚 (gāng) = advérbio (antes do verbo); 刚才 (gāngcái) = substantivo de tempo (pode iniciar a frase)",
+      "exemplo": "我刚到 (Wǒ gāng dào — acabei de chegar) vs 刚才我在睡觉 (Gāngcái wǒ zài shuìjiào — agora há pouco eu estava dormindo)"
     },
     {
       "id": "cmp-14",
-      "par": "这么 vs 那么",
-      "diferenca": "这么 = algo perto (agora/aqui); 那么 = algo distante (outro lugar/passado)",
-      "exemplo": "你今天怎么这么漂亮 vs 他昨天怎么那么生气"
+      "par": "这么 (zhème) vs 那么 (nàme)",
+      "diferenca": "这么 (zhème) = algo perto (agora/aqui); 那么 (nàme) = algo distante (outro lugar/passado)",
+      "exemplo": "你今天怎么这么漂亮？ (Nǐ jīntiān zěnme zhème piàoliang? — como você está bonita hoje!) vs 他昨天怎么那么生气？ (Tā zuótiān zěnme nàme shēngqì? — por que ele ficou tão bravo ontem?)"
     },
     {
       "id": "cmp-15",
-      "par": "以为 vs 觉得",
-      "diferenca": "以为 = achava (e estava errado); 觉得 = acho (opinião)",
-      "exemplo": "我以为他们在吵架 vs 我觉得他们很配"
+      "par": "以为 (yǐwéi) vs 觉得 (juéde)",
+      "diferenca": "以为 (yǐwéi) = achava (e estava errado); 觉得 (juéde) = acho (opinião)",
+      "exemplo": "我以为他们在吵架 (Wǒ yǐwéi tāmen zài chǎojià — eu achei que eles estavam brigando) vs 我觉得他们很配 (Wǒ juéde tāmen hěn pèi — acho que eles combinam muito)"
     },
     {
       "id": "cmp-16",
-      "par": "还是 vs 或者",
-      "diferenca": "还是 = \"ou\" em perguntas; 或者 = \"ou\" em afirmações",
-      "exemplo": "你喝茶还是咖啡？ vs 喝茶或者咖啡都行"
+      "par": "还是 (háishi) vs 或者 (huòzhě)",
+      "diferenca": "还是 (háishi) = \"ou\" em perguntas; 或者 (huòzhě) = \"ou\" em afirmações",
+      "exemplo": "你喝茶还是咖啡？ (Nǐ hē chá háishi kāfēi? — você quer chá ou café?) vs 喝茶或者咖啡都行 (Hē chá huòzhě kāfēi dōu xíng — chá ou café, tanto faz)"
     },
     {
       "id": "cmp-17",
-      "par": "会 vs 能 vs 可以",
-      "diferenca": "会 = saber (habilidade aprendida); 能 = conseguir (capacidade/condição); 可以 = poder (permissão)",
-      "exemplo": "我会开车 / 我今天不能开车 / 这里可以停车吗？"
+      "par": "会 (huì) vs 能 (néng) vs 可以 (kěyǐ)",
+      "diferenca": "会 (huì) = saber (habilidade aprendida); 能 (néng) = conseguir (capacidade/condição); 可以 (kěyǐ) = poder (permissão)",
+      "exemplo": "我会开车 (Wǒ huì kāichē — sei dirigir) / 我今天不能开车 (Wǒ jīntiān bù néng kāichē — hoje não posso dirigir) / 这里可以停车吗？ (Zhèlǐ kěyǐ tíngchē ma? — pode estacionar aqui?)"
     },
     {
       "id": "cmp-18",
-      "par": "想 vs 要",
-      "diferenca": "想 = querer (desejo, mais suave); 要 = querer (decidido) / ir fazer",
-      "exemplo": "我想喝奶茶 vs 我要喝奶茶！"
+      "par": "想 (xiǎng) vs 要 (yào)",
+      "diferenca": "想 (xiǎng) = querer (desejo, mais suave); 要 (yào) = querer (decidido) / ir fazer",
+      "exemplo": "我想喝奶茶 (Wǒ xiǎng hē nǎichá — estou com vontade de chá com leite) vs 我要喝奶茶！ (Wǒ yào hē nǎichá! — quero chá com leite!)"
     },
     {
       "id": "cmp-19",
-      "par": "块 vs 元",
-      "diferenca": "块 = yuan na fala; 元 = yuan escrito, preços e avisos",
-      "exemplo": "五块钱 vs 五十元"
+      "par": "块 (kuài) vs 元 (yuán)",
+      "diferenca": "块 (kuài) = yuan na fala; 元 (yuán) = yuan escrito, preços e avisos",
+      "exemplo": "五块钱 (wǔ kuài qián — cinco yuan) vs 五十元 (wǔshí yuán — cinquenta yuan)"
     },
     {
       "id": "cmp-20",
-      "par": "好 + Verbo vs 难 + Verbo",
-      "diferenca": "好 = agradável/fácil de…; 难 = ruim/difícil de…",
-      "exemplo": "好吃 / 难吃, 好看 / 难看"
+      "par": "好 (hǎo) + Verbo vs 难 (nán) + Verbo",
+      "diferenca": "好 (hǎo) = agradável/fácil de…; 难 (nán) = ruim/difícil de…",
+      "exemplo": "好吃 (hǎochī — gostoso) / 难吃 (nánchī — ruim de comer), 好看 (hǎokàn — bonito) / 难看 (nánkàn — feio)"
     },
     {
       "id": "cmp-21",
-      "par": "跟 vs 和 vs 同 vs 与",
-      "diferenca": "Mesmo papel (com / e). 跟 (gēn) = o mais falado; 和 (hé) = neutro, muito usado como \"e\"; 同 (tóng) = formal/regional; 与 (yǔ) = escrito (títulos, notícias). Só 跟 significa \"seguir\": 跟我读 (gēn wǒ dú — repita depois de mim).",
-      "exemplo": "我跟他见面 (Wǒ gēn tā jiànmiàn) ≈ 我和他见面 (Wǒ hé tā jiànmiàn) · 中国与巴西 (Zhōngguó yǔ Bāxī)"
+      "par": "跟 (gēn) vs 和 (hé) vs 同 (tóng) vs 与 (yǔ)",
+      "diferenca": "Mesmo papel (com / e). 跟 (gēn) = o mais falado; 和 (hé) = neutro, muito usado como \"e\"; 同 (tóng) = formal/regional; 与 (yǔ) = escrito (títulos, notícias). Só 跟 (gēn) significa \"seguir\": 跟我读 (gēn wǒ dú — repita depois de mim).",
+      "exemplo": "我跟他见面 (Wǒ gēn tā jiànmiàn — eu me encontro com ele) ≈ 我和他见面 (Wǒ hé tā jiànmiàn) · 中国与巴西 (Zhōngguó yǔ Bāxī — China e Brasil)"
     },
     {
       "id": "cmp-22",
-      "par": "跟…说 vs 对…说",
+      "par": "跟…说 (gēn… shuō) vs 对…说 (duì… shuō)",
       "diferenca": "跟…说 (gēn… shuō) = contar/avisar numa conversa; 对…说 (duì… shuō) = palavras dirigidas a alguém, comum em citações.",
-      "exemplo": "你跟他说一下 (Nǐ gēn tā shuō yíxià) · 他对我说：\"我爱你\" (Tā duì wǒ shuō: \"Wǒ ài nǐ\")"
+      "exemplo": "你跟他说一下 (Nǐ gēn tā shuō yíxià — avisa ele) · 他对我说：\"我爱你\" (Tā duì wǒ shuō: \"Wǒ ài nǐ\" — ele me disse: \"eu te amo\")"
     },
     {
       "id": "cmp-23",
-      "par": "给 vs 对 vs 向",
+      "par": "给 (gěi) vs 对 (duì) vs 向 (xiàng)",
       "diferenca": "给 (gěi) = quem recebe a ação (ligar, mandar, comprar para); 对 (duì) = alvo de atitude, sentimento ou fala; 向 (xiàng) = direção, mais formal (aprender com, pedir, desculpar-se).",
-      "exemplo": "给我打电话 (gěi wǒ dǎ diànhuà) · 对我很好 (duì wǒ hěn hǎo) · 向他学习 (xiàng tā xuéxí)"
+      "exemplo": "给我打电话 (gěi wǒ dǎ diànhuà — me liga) · 对我很好 (duì wǒ hěn hǎo — é muito bom comigo) · 向他学习 (xiàng tā xuéxí — aprender com ele)"
     },
     {
       "id": "cmp-24",
-      "par": "Verbos separáveis + 跟",
-      "diferenca": "见面、结婚、离婚、聊天、吵架、分手 (jiànmiàn, jiéhūn, líhūn, liáotiān, chǎojià, fēnshǒu) não aceitam objeto direto: a pessoa entra com 跟/和 antes do verbo.",
-      "exemplo": "❌ 见面他 → ✅ 跟他见面 (gēn tā jiànmiàn)"
+      "par": "Verbos separáveis + 跟 (gēn)",
+      "diferenca": "见面、结婚、离婚、聊天、吵架、分手 (jiànmiàn, jiéhūn, líhūn, liáotiān, chǎojià, fēnshǒu — encontrar-se, casar, divorciar-se, conversar, brigar, terminar) não aceitam objeto direto: a pessoa entra com 跟/和 (gēn/hé) antes do verbo.",
+      "exemplo": "❌ 见面他 (jiànmiàn tā) → ✅ 跟他见面 (gēn tā jiànmiàn — encontrar-se com ele)"
     },
     {
       "id": "cmp-25",
-      "par": "打 vs 踢 vs 玩 (jogar)",
-      "diferenca": "打 (dǎ) = esportes com as mãos ou raquete e jogos de mesa (打篮球 dǎ lánqiú, 打牌 dǎpái); 踢 (tī) = com o pé (踢足球 tī zúqiú); 玩 (wán) = brincar / jogar em geral (玩手机 wán shǒujī — mexer no celular).",
-      "exemplo": "打篮球 (dǎ lánqiú) · 踢足球 (tī zúqiú) · 玩游戏 (wán yóuxì) ≈ 打游戏 (dǎ yóuxì)"
+      "par": "打 (dǎ) vs 踢 (tī) vs 玩 (wán) (jogar)",
+      "diferenca": "打 (dǎ) = esportes com as mãos ou raquete e jogos de mesa (打篮球 dǎ lánqiú — jogar basquete; 打牌 dǎpái — jogar cartas); 踢 (tī) = com o pé (踢足球 tī zúqiú — jogar futebol); 玩 (wán) = brincar / jogar em geral (玩手机 wán shǒujī — mexer no celular).",
+      "exemplo": "打篮球 (dǎ lánqiú — jogar basquete) · 踢足球 (tī zúqiú — jogar futebol) · 玩游戏 (wán yóuxì — jogar videogame) ≈ 打游戏 (dǎ yóuxì)"
     },
     {
       "id": "cmp-26",
-      "par": "打算 vs 想 vs 准备",
+      "par": "打算 (dǎsuàn) vs 想 (xiǎng) vs 准备 (zhǔnbèi)",
       "diferenca": "打算 (dǎsuàn) = plano já pensado; 想 (xiǎng) = vontade; 准备 (zhǔnbèi) = plano concreto, já em preparação.",
-      "exemplo": "我打算明年去中国 (Wǒ dǎsuàn míngnián qù Zhōngguó) · 我想去中国 (Wǒ xiǎng qù Zhōngguó) · 我准备下个月去 (Wǒ zhǔnbèi xià ge yuè qù)"
+      "exemplo": "我打算明年去中国 (Wǒ dǎsuàn míngnián qù Zhōngguó — pretendo ir à China ano que vem) · 我想去中国 (Wǒ xiǎng qù Zhōngguó — quero ir à China) · 我准备下个月去 (Wǒ zhǔnbèi xià ge yuè qù — vou no mês que vem, já estou me preparando)"
     },
     {
       "id": "cmp-27",
-      "par": "从 vs 离",
+      "par": "从 (cóng) vs 离 (lí)",
       "diferenca": "从 (cóng) = ponto de partida de um movimento ou período; 离 (lí) = distância (estática) entre dois pontos, ou tempo que falta.",
-      "exemplo": "我从家走到公司 (Wǒ cóng jiā zǒu dào gōngsī) · 我家离公司很近 (Wǒ jiā lí gōngsī hěn jìn)"
+      "exemplo": "我从家走到公司 (Wǒ cóng jiā zǒu dào gōngsī — vou a pé de casa até o trabalho) · 我家离公司很近 (Wǒ jiā lí gōngsī hěn jìn — minha casa é perto do trabalho)"
     },
     {
       "id": "cmp-28",
-      "par": "往 vs 向 vs 对",
+      "par": "往 (wǎng) vs 向 (xiàng) vs 对 (duì)",
       "diferenca": "往 (wǎng) = direção de um movimento, o mais falado na rua; 向 (xiàng) = direção, mais formal, também para pessoas; 对 (duì) = alvo de uma atitude ou fala.",
-      "exemplo": "往左拐 (wǎng zuǒ guǎi) · 向他学习 (xiàng tā xuéxí) · 对我很好 (duì wǒ hěn hǎo)"
+      "exemplo": "往左拐 (wǎng zuǒ guǎi — vire à esquerda) · 向他学习 (xiàng tā xuéxí — aprender com ele) · 对我很好 (duì wǒ hěn hǎo — é muito bom comigo)"
     },
     {
       "id": "cmp-29",
-      "par": "把 vs 被",
+      "par": "把 (bǎ) vs 被 (bèi)",
       "diferenca": "把 (bǎ) = o sujeito age sobre o objeto (ativa); 被 (bèi) = o objeto sofre a ação (passiva), em geral algo ruim.",
-      "exemplo": "我把杯子打破了 (Wǒ bǎ bēizi dǎpò le) · 杯子被我打破了 (Bēizi bèi wǒ dǎpò le)"
+      "exemplo": "我把杯子打破了 (Wǒ bǎ bēizi dǎpò le — eu quebrei o copo) · 杯子被我打破了 (Bēizi bèi wǒ dǎpò le — o copo foi quebrado por mim)"
     },
     {
       "id": "cmp-30",
-      "par": "做 vs 干 vs 搞 vs 弄",
+      "par": "做 (zuò) vs 干 (gàn) vs 搞 (gǎo) vs 弄 (nòng)",
       "diferenca": "做 (zuò) = neutro, produzir; 干 (gàn) = coloquial, trabalho/ação; 搞 (gǎo) = coloquial, \"dar um jeito\"; 弄 (nòng) = manusear, resultado muitas vezes sem querer.",
-      "exemplo": "做饭 (zuòfàn) · 干活 (gànhuó) · 搞定 (gǎodìng) · 弄坏 (nònghuài)"
+      "exemplo": "做饭 (zuòfàn — cozinhar) · 干活 (gànhuó — fazer o serviço) · 搞定 (gǎodìng — resolver) · 弄坏 (nònghuài — quebrar sem querer)"
     },
     {
       "id": "cmp-31",
-      "par": "开 vs 打开",
-      "diferenca": "开 (kāi) = abrir / ligar e usos abstratos (reunião, carro, loja); 打开 (dǎkāi) = abrir algo fechado (caixa, garrafa, arquivo) ou ligar um aparelho. Nos usos abstratos só cabe 开.",
-      "exemplo": "开门 (kāimén) ≈ 打开门 (dǎkāi mén) · 打开瓶子 (dǎkāi píngzi) · 开会 (kāihuì)"
+      "par": "开 (kāi) vs 打开 (dǎkāi)",
+      "diferenca": "开 (kāi) = abrir / ligar e usos abstratos (reunião, carro, loja); 打开 (dǎkāi) = abrir algo fechado (caixa, garrafa, arquivo) ou ligar um aparelho. Nos usos abstratos só cabe 开 (kāi).",
+      "exemplo": "开门 (kāimén — abrir a porta) ≈ 打开门 (dǎkāi mén) · 打开瓶子 (dǎkāi píngzi — abrir a garrafa) · 开会 (kāihuì — fazer reunião)"
     }
   ]
 };
