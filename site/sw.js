@@ -1,7 +1,7 @@
 // Service worker: permite abrir o glossário sem internet.
 // Estratégia "rede primeiro": com internet, sempre pega a versão mais nova publicada;
 // sem internet, usa a última cópia salva. O áudio (VoiceRSS) não é guardado.
-const CACHE = 'glossario-v8';
+const CACHE = 'glossario-v9';
 const ARQUIVOS = [
   './',
   './index.html',
